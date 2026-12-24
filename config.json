@@ -1,0 +1,11 @@
+{
+  "_note": "只放非敏感默认值，可安全提交到公开仓库。SUPABASE_URL / SUPABASE_KEY 必须通过 Streamlit Secrets 或环境变量注入，不要写在这里。",
+  "initial_cash": 20000,
+  "fee_buy_etf": 6,
+  "fee_sell_etf": 6,
+  "fee_buy_stock": 6,
+  "fee_sell_stock": 6,
+  "stamp_tax_rate": 0.0005,
+  "commission_warn_ratio": 0.005,
+  "quote_ttl": 60
+}
