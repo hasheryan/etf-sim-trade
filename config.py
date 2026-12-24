@@ -16,8 +16,8 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent
 
 DEFAULTS = {
-    "supabase_url": "",
-    "supabase_key": "",
+    "supabase_url": "https://pavrosqvuhcawklkfyfa.supabase.co",
+    "supabase_key": "sb_publishable_O33LV55gBPfstwGDG8zHCw_6vKTJn8D",
     "initial_cash": 20000.0,
     "fee_buy_etf": 6.0,
     "fee_sell_etf": 6.0,
